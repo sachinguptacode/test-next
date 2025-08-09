@@ -16,7 +16,7 @@ const About = async () => {
           Hello! My name is <strong>Sachin</strong>. I am a passionate <strong>Full Stack Developer</strong>
           specializing in <strong>Node.js</strong> and <strong>React.js</strong>. I love building scalable and responsive web applications. <br /><br />
           With experience in backend development, REST APIs, MongoDB, Prisma, and modern frontend tools, I aim to deliver clean and efficient code.
-          I enjoy solving real-world problems through code and learning new technologies every day.
+          I enjoy solving real-world problems through code and learning new technologies every day. gfbbrjhe
         </p>
       </div>
 
